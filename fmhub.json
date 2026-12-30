@@ -1,6 +1,7 @@
 {
   "what": "Learn music on the FM-1 from zero. The keys light up, notes fall onto them, and short lessons explain what you hear: rhythm, scales, chords, harmony, reading. 87 lessons and 59 songs, in English, Spanish, Portuguese and Russian, with a sampled grand piano.",
   "author": "Zibx",
+  "verify": "hub-00dec367",
   "kinds": ["other"],
   "play": "https://blog.form.dev/fm1/emu/",
   "image": "app/docs/img/song.png",
