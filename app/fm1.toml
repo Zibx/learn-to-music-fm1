@@ -1,0 +1,25 @@
+# fm1-base's build settings (tools/build.py)
+name = "FORMO"
+id_prefix = "FM-1_443"
+usb_manufacturer = "Formo"
+usb_product = "FORMO FM-1"
+words = "words.tsv"
+ble = false
+font_trim = true
+o2 = ["dsp/erk.c"]
+device_include = ["dsp/compat"]
+gen = ["tools/gen_fonts.py {gen}"]
+title = "Formo"
+tagline = "learn to music"
+licence = "MPL-2.0"
+credits = "Built on fm1-base and felucca-bsp. Piano engine from Erik37. Samples: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0)."
+author = "Zibx"
+repo = "https://github.com/Zibx/learn-to-music-fm1"
+site = "https://blog.form.dev/sound/formo-learn-to-music"
+install = "https://blog.form.dev/fm1/install/"
+screenshot = "app/docs/img/song.png"
+description = "A music theory course for the FM-1: lessons, ear training, solfege and 59 songs. In English, Spanish, Portuguese and Russian."
+tags = ["synth", "utility"]
+
+# room for the languages and songs: our store is at 0xDC000 and above
+app_end = 0xDC000

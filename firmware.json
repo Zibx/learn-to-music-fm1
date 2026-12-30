@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "id": "formo",
+  "name": "Formo",
+  "author": "Zibx",
+  "license": "MPL-2.0",
+  "tagline": "learn to music",
+  "description": "A music theory course for the FM-1: lessons, ear training, solfege and 59 songs. In English, Spanish, Portuguese and Russian.",
+  "tags": ["synth", "utility"],
+  "install": "https://blog.form.dev/fm1/install/",
+  "site": "https://blog.form.dev/sound/formo-learn-to-music",
+  "source": "https://github.com/Zibx/learn-to-music-fm1",
+  "screenshot": "app/docs/img/song.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "screen-reader"]
+  },
+  "credits": "Built on fm1-base and felucca-bsp. Piano engine from Erik37. Samples: Salamander Grand Piano V3 by Alexander Holm (CC BY 3.0)."
+}

@@ -1,0 +1,8 @@
+app/build/
+app/gen_course.h
+app/web/words/
+course/fm1-course.html
+rollback/
+PLAN.md
+shots/
+__pycache__/

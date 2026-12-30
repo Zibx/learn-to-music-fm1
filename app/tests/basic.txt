@@ -1,0 +1,224 @@
+# the controls, the lists, a page to play, an ear question, a song, saved progress
+splashshot splash.png
+expect splash_lit.0.240 57600
+wait 300
+expect view 0
+expect chapter 0
+expect full 0
+turn K2 1
+wait 50
+expect full 1
+# ALGORITHM: lessons; PRESETS: chapters; SELECT: pages
+turn ALGO 1
+wait 50
+expect lesson 1
+turn SELECT 1
+wait 50
+expect page 1
+turn PRESET 1
+wait 50
+expect chapter 1
+expect lesson 0
+expect page 0
+turn ALGO 2
+wait 50
+expect lesson 2
+# HOME: the list, on the lesson we were in; the same dial moves, SEL enters
+tap HOME
+wait 100
+expect view 1
+expect row 2
+shot course.png
+turn ALGO 1
+wait 50
+expect row 3
+shot course2.png
+tap SEL
+wait 50
+expect view 0
+expect lesson 3
+tap HOME
+wait 50
+turn PRESET 13
+wait 100
+expect chapter 0
+shot course_first.png
+turn PRESET -1
+wait 100
+expect chapter 13
+shot course_last.png
+turn SELECT 1
+wait 50
+expect row 1
+turn PRESET 1
+turn SELECT 2
+wait 50
+tap OCT+
+wait 50
+expect chapter 0
+expect lesson 2
+# a question: listen, SEL tells and shows, SEL again tries another; SELECT turns the page
+tap OCT+
+wait 50
+expect page 1
+shot ask.png
+tap PLAY
+wait 100
+expect running 1
+expect lit 0
+tap SEL
+wait 100
+expect said 1
+expect running 1
+expect lit >0
+shot told.png
+wait 4000
+shot told2.png
+tap SEL
+wait 100
+expect said 0
+expect running 1
+expect lit 0
+turn SELECT 1
+wait 50
+expect page 2
+# a page to play: chapter 1 lesson 1 page 3, F#4 first
+turn ALGO -2
+wait 50
+tap OCT+
+tap OCT+
+wait 50
+expect lesson 0
+expect page 2
+expect lit 8192
+tapkey w3
+wait 50
+expect msg 1
+shot wrong.png
+tapkey 13
+tapkey 15
+tapkey 17
+tapkey 20
+tapkey 22
+tapkey 25
+wait 50
+expect msg 2
+shot done.png
+# again: the light comes only after a wait, or a wrong key
+tap REC
+wait 200
+expect lit 0
+shot again.png
+wait 1600
+expect lit 8192
+tapkey 13
+wait 20
+expect lit 0
+expect pos 1
+tapkey w3
+wait 50
+expect lit 32768
+# the page's falling round
+tap OCT+
+wait 50
+expect page 3
+shot fall.png
+tap REC
+wait 200
+expect running 1
+shot fall_run.png
+wait 6000
+expect over 0
+tap EDIT
+tap REC
+wait 70000
+expect over 1
+shot fall_over.png
+tap EDIT
+# mixed pages, and back to where they were started
+tap FX
+wait 1500
+expect mix 1
+shot mix.png
+tap OCT+
+wait 50
+expect mix 1
+tap OCT-
+wait 50
+expect mix 0
+expect page 3
+expect lesson 0
+tap FX
+tap HOME
+wait 50
+expect chapter 0
+expect row 0
+# songs
+tap SEQ
+wait 100
+expect view 2
+shot songs.png
+turn PRESET 2
+wait 50
+expect row 14
+turn PRESET -2
+wait 50
+turn ALGO 1
+wait 50
+expect row 1
+tap SEL
+wait 100
+expect view 4
+expect over 0
+shot song.png
+tap PLAY
+wait 3000
+shot song_listen.png
+tap PLAY
+wait 50
+expect running 0
+tap REC
+wait 500
+shot song_count.png
+# waits for the first note as long as it takes
+wait 9000
+expect running 1
+expect over 0
+expect score 0
+shot song_wait.png
+tap EDIT
+wait 50
+expect running 0
+tap REC
+wait 100000
+expect over 1
+expect score 0
+shot song_over.png
+tap OCT-
+wait 50
+expect view 2
+tap GLO
+wait 100
+expect view 3
+shot gloss.png
+turn ALGO 60
+turn ALGO 60
+wait 100
+shot gloss2.png
+tap SEL
+wait 100
+expect view 0
+turn K1 1
+wait 50
+shot toast.png
+turn K4 1
+wait 1500
+shot names.png
+turn PRESET 5
+wait 50
+expect chapter 6
+wait 5000
+reboot
+wait 300
+expect view 0
+expect chapter 6
